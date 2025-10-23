@@ -1,0 +1,8 @@
+﻿"z_axis_ball_bearing_dia"= 50.5
+"cf_rod_od" = 20.5
+"m6_hole_size"= 7mm
+"D1@Boss-Extrude3"=22
+"bolt_cult_width"= 20
+"bolt_cut_length" =7
+"8mm_vertical_rod_od"=8.2
+"10mm_vertical_rod_od" = 10.3

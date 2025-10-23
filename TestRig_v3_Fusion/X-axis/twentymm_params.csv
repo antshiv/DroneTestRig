@@ -1,0 +1,13 @@
+Name,Unit,Expression,Value,Comments,Favorite
+tolerance,mm,0.2 mm,0.20,,false
+nut_width,mm,9.8 mm,9.80,,false
+nut_height,mm,5.8 mm,5.80,,false
+bot_width,mm,6 mm,6.00,,false
+bolt_head_width,mm,12.7 mm,12.70,,false
+length,mm,100 mm,100.00,,false
+Eight_mm_RodInner,mm,7 mm - tolerance,6.80,,false
+Eight_mm_RodOuter,mm,8 mm + tolerance,8.20,,false
+Ten_mm_RodInner,mm,8 mm - tolerance,7.80,10 mm rod inner dimension is 8mm.,false
+Ten_mm_RodOuterThickness,mm,10 mm + tolerance,10.20,10mm rod outer thickness,false
+Twenty_mm_RodOuter,mm,20 mm + tolerance,20.20,,false
+Twenty_mm_RodInner,mm,17 mm - tolerance,16.80,,false

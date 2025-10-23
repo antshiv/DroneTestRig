@@ -1,0 +1,5 @@
+Name,Unit,Expression,Value,Comments,Favorite
+Ten_mm_RodInner,mm,8 mm - tolerance,7.80,10 mm rod inner dimension is 8mm. ,false
+Ten_mm_RodOuterThickness,mm,10 mm + tolerance,10.20,10mm rod outer thickness,false
+tolerance,mm,0.2 mm,0.20,,false
+length,mm,100 mm,100.00,,false

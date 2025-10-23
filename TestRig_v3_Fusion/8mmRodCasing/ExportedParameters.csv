@@ -1,0 +1,6 @@
+Name,Unit,Expression,Value,Comments,Favorite
+tolerance,mm,0.3 mm,0.30,,false
+nut_width,mm,9.8 mm,9.80,,false
+nut_height,mm,5.8 mm,5.80,,false
+bot_width,mm,6 mm,6.00,,false
+bolt_head_width,mm,12.7 mm,12.70,,false

@@ -1,0 +1,4 @@
+﻿"magnet_hole_width"= 6
+"magnet_hole_length"= 15
+"magnet_hole_depth"= 3
+"dual_rod_distance"= 4mm

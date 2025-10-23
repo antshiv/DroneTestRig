@@ -1,0 +1,13 @@
+﻿"box_size"= 10mm
+"big_rod_diameter"= 5.4mm
+"length_extrude"= 60mm
+"lever_rod_diameter"= 3.4
+"lever_hole_grip_distance"= 5.2
+"cut_size"= 30
+"lever_holder_box"= 6mm
+"bottom_extruder_cut_distance"= 7mm
+"block_length_buffer"= 25
+"z_axis_ball_bearing_dia"= 50.5
+"ball_bearing_height" =20.1
+"cf_rod_od"= 20.3
+"m6_hole_size"= 7mm
